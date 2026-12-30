@@ -1,0 +1,8 @@
+body { margin: 0; font-family: Verdana, sans-serif; background: #eef4f3; color: #1d2b2a; }
+header { background: #0f5c56; color: #fff; text-align: center; padding: 30px 16px; }
+a { color: #ffd166; }
+a:hover { color: #fff; }
+main { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 960px; margin: 30px auto; padding: 0 16px; }
+section { background: #fff; border: 2px solid #0f5c56; border-radius: 8px; margin: 0; padding: 20px; width: auto; }
+section:hover { background: #fff4d6; border-color: #c77d00; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; } }
